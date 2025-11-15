@@ -2,10 +2,21 @@ const start = document.getElementById("start");
 const stop = document.getElementById("stop");
 const reset = document.getElementById("reset");
 const timer = document.getElementById("timer");
+const adDate = document.getElementById("date");
 
 
 let timeLeft = 1500;
 let interval;
+
+let date = new Date();
+
+let formattedDate = date.toLocaleString("tr-TR", {
+    day:"2-digit",
+    month: "numeric",
+    year: "numeric",
+})
+
+adDate.textContent = formattedDate;
 
 
 const updateTimer = () => {
